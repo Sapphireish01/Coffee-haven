@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coffee Haven - Your cozy corner for the best coffee in town. Enjoy our handcrafted beverages and delicious pastries.">
+  <meta name="keywords" content="coffee, cafe, espresso, latte, cappuccino, pastries, bakery, coffee shop">
+  <meta name="author" content="Coffee Haven Team">
+  <title>Coffee Haven</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Lobster&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            lobster: ['Lobster', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .custom-shape-divider {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .custom-shape-divider svg {
+      position: relative;
+      display: block;
+      width: calc(210% + 1.3px);
+      height: 80px;
+    }
+    .shape-fill-brown {
+      fill: #C18553;
+    }
+    .shape-fill-white {
+      fill: #FFFFFF;
+    }
+    @media (min-width: 768px) {
+      .custom-shape-divider svg {
+        height: 114px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#FFF9F9] font-montserrat">
+
+  <!-- Mobile Menu Button -->
+  <div class="md:hidden fixed top-4 right-4 z-50">
+    <button id="mobileMenuButton" class="text-white text-2xl">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden fixed inset-0 bg-[#441305] z-40 flex flex-col items-center justify-center">
+    <button id="closeMenuButton" class="absolute top-4 right-4 text-white text-2xl">
+      <i class="fas fa-times"></i>
+    </button>
+    <nav class="flex flex-col items-center gap-6 text-white">
+      <a href="#" class="text-xl">Home</a>
+      <a href="#" class="text-xl">Shop</a>
+      <a href="#" class="text-xl">About</a>
+      <a href="#" class="text-xl">Contact</a>
+      <a href="#" class="text-xl">Socials</a>
+      <a href="#" class="text-xl flex items-center">
+        Cart <i class="fa-solid fa-cart-shopping ml-2"></i>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen md:h-[85vh] text-white overflow-hidden">
+    <!-- Background Image -->
+    <div class="absolute inset-0 h-full w-full">
+      <div class="w-full h-full bg-cover bg-center" style="background-image: url('/Assets/images/hero-bg.png');"></div>
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+    </div>
+
+    <!-- Gradient Overlay -->
+    <div class="absolute inset-0 z-10 bg-gradient-to-r from-[#441305] via-[#441305]/90 to-transparent"></div>
+
+    <!-- Navigation -->
+    <nav class="relative z-20 px-4 py-4 md:px-8 md:py-4 flex justify-between items-center">
+      <div class="text-xl md:text-2xl font-lobster">Coffee Haven</div>
+      <div class="hidden md:flex items-center space-x-4 text-sm">
+        <a href="#" class="px-3 py-2 hover:bg-[#AA927C] hover:text-black rounded">Home</a>
+        <a href="#" class="px-3 py-2 hover:bg-[#AA927C] hover:text-black rounded">Shop</a>
+        <a href="#" class="px-3 py-2 hover:bg-[#AA927C] hover:text-black rounded">About</a>
+        <a href="#" class="px-3 py-2 hover:bg-[#AA927C] hover:text-black rounded">Contact</a>
+        <a href="#" class="px-3 py-2 hover:bg-[#AA927C] hover:text-black rounded">Socials</a>
+        <a href="#" class="flex items-center px-3">
+          Cart <i class="fa-solid fa-cart-shopping ml-1"></i>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="relative z-20 h-[calc(100%-80px)] flex items-center px-6 md:px-16 lg:px-24">
+      <div>
+        <h1 class="text-3xl md:text-5xl lg:text-7xl font-bold mb-4 leading-tight">
+          Brewed with<br>
+          passion, served<br>
+          with <span class="font-lobster">love</span>
+        </h1>
+        <p class="mb-6 text-base md:text-lg text-gray-200 max-w-md md:max-w-xl">
+          From velvety espressos to smooth pour-overs, every cup is crafted to stir your senses and calm your soul
+        </p>
+        <button class="bg-white text-[#441305] px-5 py-3 rounded shadow font-semibold hover:bg-gray-200 transition">
+          Order now
+        </button>
+      </div>
+    </div>
+
+    <!-- Shape Dividers -->
+    <div class="custom-shape-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill-brown"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="max-w-[1240px] mx-auto px-4 md:px-8">
+    
+    <!-- Bestsellers Section -->
+    <section class="py-12">
+      <h2 class="text-2xl font-bold mb-6 text-center">Bestsellers</h2>
+      
+      <div class="relative">
+        <div class="overflow-x-auto pb-4">
+          <div class="flex space-x-4 w-max">
+            <!-- Product Cards -->
+            <div class="w-64 flex-shrink-0">
+              <div class="relative">
+                <img src="/Assets/images/bestseller1.png" alt="Crunch Cappuccino" class="w-full h-48 md:h-64 object-cover rounded shadow">
+                <div class="absolute bottom-0 right-0 bg-[#441305] text-white text-sm font-bold px-3 py-2 rounded-tl-lg">
+                  $10.60
+                </div>
+              </div>
+              <h4 class="text-lg font-bold mt-2">Crunch Cappuccino</h4>
+              <p class="text-sm">Cozy maple flavor with a dash of cinnamon spice.</p>
+            </div>
+            
+            <!-- Repeat for other products -->
+            <!-- ... -->
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="flex justify-center mt-6">
+        <button class="bg-[#441305] text-white px-6 py-3 rounded shadow hover:bg-[#AA927C] transition">
+          View All
+        </button>
+      </div>
+    </section>
+
+    <!-- Special Combos Section -->
+    <section class="py-12">
+      <h2 class="text-2xl font-bold mb-6 text-center">Special Combos Offers</h2>
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="w-full md:w-1/2">
+          <img class="w-full h-auto rounded shadow" src="/Assets/images/S-combo-2.png" alt="">
+          <p class="font-semibold text-lg md:text-xl mt-2">Double cappucino and croissants</p>
+        </div>
+        <div class="w-full md:w-1/2">
+          <img class="w-full h-auto rounded shadow" src="/Assets/images/S-combo-1.png" alt="">
+          <p class="font-semibold text-lg md:text-xl mt-2">Latte and double soft rolls</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-12">
+      <h2 class="text-2xl font-bold mb-6 text-center">Why You Choose Us</h2>
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="lg:w-1/2">
+          <p class="text-lg mb-6">Whether you're here to work, catch up, or simply take a break, <strong class="text-[#441305]">Coffee Haven</strong> is your cozy corner in the city.</p>
+          <div class="mb-8">
+            <img class="w-full rounded shadow" src="/Assets/images/map.png" alt="">
+            <button class="flex items-center bg-[#441305] text-white px-4 py-2 rounded shadow hover:bg-[#AA927C] transition mt-4 mx-auto">
+              Locate Us <img src="/Assets/images/arrow.png" alt="" class="ml-2 h-4">
+            </button>
+          </div>
+          <div class="flex flex-col md:flex-row items-center gap-4 justify-center">
+            <p class="font-bold text-lg">Enjoy fast delivery</p>
+            <img src="/Assets/images/delivery.png" alt="" class="h-8">
+            <p class="font-bold text-lg">when you order online</p>
+          </div>
+        </div>
+        <div class="lg:w-1/2 hidden lg:block">
+          <img class="w-full rounded shadow" src="/Assets/images/Frame.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffee Beans Section -->
+    <section class="py-12">
+      <div class="bg-[#441305] rounded-lg p-8 md:p-16 text-center">
+        <p class="text-white text-lg md:text-xl mb-4">Our beans are sourced from small farms, roasted to perfection, and brewed by skilled baristas.</p>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-12">
+      <h2 class="text-2xl font-bold mb-6 text-center">Our Customers Reviews</h2>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <div class="bg-white shadow rounded p-2">
+          <img src="/Assets/images/IG Post-1.png" alt="" class="w-full h-auto">
+        </div>
+        <div class="bg-white shadow rounded p-2">
+          <img src="/Assets/images/IG Post-2.png" alt="" class="w-full h-auto">
+        </div>
+        <div class="bg-white shadow rounded p-2 hidden md:block">
+          <img src="/Assets/images/IG Post-3.png" alt="" class="w-full h-auto">
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-12">
+      <div class="max-w-md mx-auto text-center">
+        <h2 class="text-2xl font-bold mb-4">Stay In Touch!</h2>
+        <p class="mb-6">Be the first to know about discounts and sales</p>
+        <form class="flex flex-col sm:flex-row gap-2">
+          <input type="email" placeholder="Enter your email" class="px-4 py-2 rounded w-full bg-[#FADAB4] placeholder-[#5B5858]" required>
+          <button type="submit" class="bg-[#441305] text-white px-6 py-2 font-semibold rounded shadow hover:bg-[#AA927C] transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#441305] text-white py-12">
+    <div class="max-w-[1240px] mx-auto px-4 md:px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-8">
+        <div class="text-xl font-lobster mb-4 md:mb-0">Coffee Haven</div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-8 w-full">
+          <div>
+            <h3 class="font-bold mb-3">Navigation</h3>
+            <ul class="space-y-2">
+              <li><a href="#" class="hover:text-[#AA927C]">Home</a></li>
+              <li><a href="#" class="hover:text-[#AA927C]">Shop</a></li>
+              <li><a href="#" class="hover:text-[#AA927C]">About</a></li>
+              <li><a href="#" class="hover:text-[#AA927C]">Cart</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h3 class="font-bold mb-3">Social Media</h3>
+            <ul class="space-y-2">
+              <li class="flex items-center gap-2"><img src="Assets/images/ig.png" alt="" class="w-4 h-4"> Instagram</li>
+              <li class="flex items-center gap-2"><img src="Assets/images/TT.png" alt="" class="w-4 h-4"> Tiktok</li>
+              <li class="flex items-center gap-2"><img src="Assets/images/fb.png" alt="" class="w-4 h-4"> Facebook</li>
+              <li class="flex items-center gap-2"><img src="Assets/images/wA.png" alt="" class="w-4 h-4"> WhatsApp</li>
+            </ul>
+          </div>
+          
+          <div class="col-span-2 md:col-span-1">
+            <h3 class="font-bold mb-3">Contact</h3>
+            <ul class="space-y-2">
+              <li>(415) 555-0173</li>
+              <li>2237 Valencia Street<br>San Francisco, CA 94110</li>
+              <li>coffeehaven@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-8 pt-4 border-t border-[#AA927C]">
+        <p class="text-sm">&copy; 2025 Coffee Haven. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+ <script src="index.js"></script>
+</body>
+</html>
