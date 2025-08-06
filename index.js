@@ -51,14 +51,3 @@ slideLeft.addEventListener("click", () => {
 
 startAutoSlide();
 
-const mobileMenuButton = document.getElementById('mobileMenuButton');
-const closeMenuButton = document.getElementById('closeMenuButton');
-const mobileMenu = document.getElementById('mobileMenu');
-
-mobileMenuButton.addEventListener('click', () => {
-    mobileMenu.classList.remove('hidden');
-});
-
-closeMenuButton.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden');
-});
